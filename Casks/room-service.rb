@@ -1,6 +1,6 @@
 cask "room-service" do
-  version "4.1.0,126"
-  sha256 "65ab820d8b5643d8283133d2af1e0e4dc09734b45b2a6fdfdca2b2a1712e816e"
+  version "4.2.0,127"
+  sha256 "69f47e4d64476238d6aa1761f6546ee098d2245c0f759f684b4df74226bfa5fb"
 
   url "https://downloads.roomservices.pro/sparkle/RoomService-#{version.csv.first}-#{version.csv.second}.zip"
   name "Room Service"
